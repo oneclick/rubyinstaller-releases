@@ -2,6 +2,8 @@ These links are used by Microsoft Store to download the packages:
 
 * https://raw.githubusercontent.com/oneclick/rubyinstaller-releases/release/rubyinstaller-4.0.10-1-x64.exe
 * https://raw.githubusercontent.com/oneclick/rubyinstaller-releases/release/rubyinstaller-4.0.10-1-arm.exe
+* https://raw.githubusercontent.com/oneclick/rubyinstaller-releases/release/rubyinstaller-4.1.0-1-x64.exe
+* https://raw.githubusercontent.com/oneclick/rubyinstaller-releases/release/rubyinstaller-4.1.0-1-arm.exe
 
 The history of this git repository is non-continous.
 Old files are removed from the history, so that only the latest 2 releases are stored.
