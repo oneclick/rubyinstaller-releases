@@ -11,7 +11,7 @@ git config pull.rebase true
 git pull
 ```
 
-Release files are updated like so:
+Ruby-4.0.x release files are updated like so:
 ```
 git-filter-repo --invert-paths --force --path  rubyinstaller-4.0.7-2-x64.exe
 git-filter-repo --invert-paths --force --path  rubyinstaller-4.0.7-2-arm.exe
@@ -19,5 +19,16 @@ wget https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-
 wget https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-4.0.10-1/rubyinstaller-4.0.10-1-arm.exe
 git add rubyinstaller-4.0.10-1-*
 git commit -am "Add RubyInstaller-4.0.10-1"
+git push -f
+```
+
+Ruby-4.1.x release files are updated like so:
+```
+git-filter-repo --invert-paths --force --path  rubyinstaller-4.1.0-1-x64.exe
+git-filter-repo --invert-paths --force --path  rubyinstaller-4.1.0-1-arm.exe
+wget https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-4.1.0-1/rubyinstaller-4.1.0-1-x64.exe
+wget https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-4.1.0-1/rubyinstaller-4.1.0-1-arm.exe
+git add rubyinstaller-4.1.0-1-*
+git commit -am "Add RubyInstaller-4.1.0-1"
 git push -f
 ```
